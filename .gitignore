@@ -1,0 +1,13 @@
+# Output data
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Config with personal data
+config.json
+
+# OS
+.DS_Store

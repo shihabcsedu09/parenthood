@@ -1,0 +1,37 @@
+{
+  "github_username": "",
+  "timezone": "America/New_York",
+  "fatherhood_date": "2024-01-15",
+  "after_start": "2024-01-16",
+  "after_end": "2026-12-31",
+  "before_start": "2022-01-01",
+  "before_end": "2024-01-15",
+  "office_hours": {
+    "start": 9,
+    "end": 17
+  },
+  "time_buckets": [
+    {"label": "12AM-6AM",  "start": 0,  "end": 6},
+    {"label": "6AM-9AM",   "start": 6,  "end": 9},
+    {"label": "9AM-12PM",  "start": 9,  "end": 12},
+    {"label": "12PM-3PM",  "start": 12, "end": 15},
+    {"label": "3PM-6PM",   "start": 15, "end": 18},
+    {"label": "6PM-8PM",   "start": 18, "end": 20},
+    {"label": "8PM-12AM",  "start": 20, "end": 24}
+  ],
+  "activity_types": [
+    "commits",
+    "pull_requests_created",
+    "pull_request_reviews",
+    "pull_request_review_comments",
+    "issues_created",
+    "issue_comments",
+    "commit_comments",
+    "pull_requests_merged"
+  ],
+  "exclude_repos": [],
+  "include_repos_only": [],
+  "output_dir": "output",
+  "granular_file": "granular_activity.json",
+  "aggregated_file": "aggregated_activity.json"
+}
